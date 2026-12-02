@@ -1,4 +1,4 @@
-# Sandevistan addon (Minecraft Bedrock 26.60.4)
+# Sandevistan addon (Minecraft Bedrock, min_engine_version 1.26.52)
 
 Структура: behavior_pack/ (манифест, предмет, рецепт), resource_pack/ (манифест, языковой файл).
 Статус: каркас. Нет: Script API, активации, эффектов, кулдауна, звука.

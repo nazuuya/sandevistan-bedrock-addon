@@ -5,7 +5,7 @@
     "description": "Sandevistan implant (resource pack)",
     "uuid": "5a7e1c3d-9b2f-4d6e-8a4c-1e3f5b7d9a23",
     "version": [0, 1, 0],
-    "min_engine_version": [26, 60, 4]
+    "min_engine_version": [1, 26, 52]
   },
   "modules": [
     { "type": "resources", "uuid": "c4b6d8f0-2a4e-4c6b-9d8f-3a5c7e9b1d45", "version": [0, 1, 0] }
