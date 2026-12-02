@@ -4,6 +4,7 @@
     "description": { "identifier": "cyberpunk:sandevistan", "category": "equipment" },
     "components": {
       "minecraft:max_stack_size": 1,
+      "minecraft:icon": { "textures": { "default": "sandevistan" } },
       "minecraft:display_name": { "value": "Sandevistan" }
     }
   }
