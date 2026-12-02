@@ -1,0 +1,13 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Sandevistan Behavior",
+    "description": "Sandevistan implant (behavior pack)",
+    "uuid": "3f1c9a2e-7b4d-4e8a-9c21-5a6b7d8e9f01",
+    "version": [0, 1, 0],
+    "min_engine_version": [26, 60, 4]
+  },
+  "modules": [
+    { "type": "data", "uuid": "8e2d4b6a-1c3f-4a9e-b7d5-2f4e6a8c0b12", "version": [0, 1, 0] }
+  ]
+}

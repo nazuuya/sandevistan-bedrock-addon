@@ -1,0 +1,14 @@
+{
+  "format_version": "1.20.0",
+  "minecraft:recipe_shaped": {
+    "description": { "identifier": "cyberpunk:sandevistan_recipe" },
+    "tags": ["crafting_table"],
+    "pattern": ["IRI", "RCR", "IRI"],
+    "key": {
+      "I": { "item": "minecraft:iron_ingot" },
+      "R": { "item": "minecraft:redstone" },
+      "C": { "item": "minecraft:clock" }
+    },
+    "result": { "item": "cyberpunk:sandevistan" }
+  }
+}
